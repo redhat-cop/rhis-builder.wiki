@@ -1,0 +1,1 @@
+This page provides more information on Phase 2 - Configuring and deploying Identity Manager

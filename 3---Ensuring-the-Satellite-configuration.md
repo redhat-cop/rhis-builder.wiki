@@ -1,0 +1,1 @@
+This section describes Phase 3, defining and deploying a Red Hat Satellite Server.
